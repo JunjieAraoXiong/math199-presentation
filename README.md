@@ -1,45 +1,55 @@
-# Math 199 Presentation: Ito Calculus
+# Itô Calculus and Stochastic Integration
 
-**Author:** Junjie Xiong
+Presentation materials by **Junjie Xiong** for Math 199, introducing stochastic integration and its connection to mathematical finance.
 
-A presentation on Ito calculus and stochastic integration, covering the key concepts needed for mathematical finance.
+## Materials
 
-## Contents
+| Resource | Description |
+| --- | --- |
+| [Slides](slide.pdf) | Main presentation: quadratic variation, Itô's lemma, stochastic integrals, and geometric Brownian motion |
+| [Handout](handout.pdf) | A compact reference for key formulas and results |
+| [Full lecture notes](full_lecture_stochastic_calculus.pdf) | Detailed derivations and proofs |
+| [Interactive notebook](demo.ipynb) | Python demonstrations with adjustable parameters |
 
-### [Slides (PDF)](slides.pdf)
-The main presentation slides covering:
-- Quadratic variation and why (dB)^2 = dt
-- Ito's Lemma
-- Key integral derivations (two methods)
-- Ito vs Stratonovich integrals
-- Geometric Brownian Motion
-- Ito isometry
+## Topics
 
-### [Handout (PDF)](handout.pdf)
-A condensed reference sheet with key formulas and results.
+- Quadratic variation and the identity `(dB)² = dt`
+- Itô's lemma and two approaches to key stochastic-integral derivations
+- Itô versus Stratonovich integration
+- Geometric Brownian motion and the Itô correction
+- Itô isometry
 
-### [Full Lecture Notes (PDF)](full_lecture_stochastic_calculus.pdf)
-Comprehensive lecture notes with detailed derivations and proofs.
+## Notebook demonstrations
 
-### [Interactive Demo (Jupyter Notebook)](demo.ipynb)
-Python notebook with interactive visualizations:
-- Quadratic variation convergence demo
-- Random walk to Brownian motion scaling
-- Geometric Brownian motion with/without Ito correction
-- Real stock data analysis
+1. **Quadratic variation:** compare the sum of squared Brownian increments with the time horizon as the partition changes
+2. **Random-walk scaling:** visualize the connection between scaled random walks and Brownian motion
+3. **Geometric Brownian motion:** toggle the Itô correction and compare the resulting paths
+4. **Stock-data example:** download recent price data and visualize prices and log returns
 
-## Key Results
+The first three demos use simulated data. The stock-data example uses `yfinance` and requires an internet connection.
 
-1. **Quadratic Variation:** sum of (Delta B)^2 converges to T as partition refines
-2. **Ito's Lemma:** df = f' dB + (1/2) f'' dt
-3. **Key Integral:** integral of B dB = (1/2)B^2 - t/2
-4. **GBM Solution:** S_t = S_0 exp[(mu - sigma^2/2)t + sigma B_t]
+## Run the notebook
 
-## Requirements
+Use Python 3 with JupyterLab, NumPy, Matplotlib, and ipywidgets:
 
-For the Jupyter notebook:
-- Python 3
-- numpy
-- matplotlib
-- ipywidgets
-- yfinance (optional, for real stock data)
+```bash
+python3 -m pip install jupyterlab numpy matplotlib ipywidgets
+python3 -m jupyterlab demo.ipynb
+```
+
+Install the optional stock-data dependency before running the final demo:
+
+```bash
+python3 -m pip install yfinance
+```
+
+Run the setup cell first, then the demonstration cells in order. If you skip `yfinance`, also skip the stock-data section.
+
+## Key identities
+
+For standard Brownian motion starting at zero:
+
+- **Quadratic variation:** the sum of squared increments converges to the elapsed time
+- **Itô's lemma:** `df(B_t) = f′(B_t) dB_t + ½ f″(B_t) dt`
+- **Brownian integral:** `∫₀ᵗ B_s dB_s = ½(B_t² - t)`
+- **Geometric Brownian motion:** `S_t = S_0 exp((μ - σ²/2)t + σB_t)`
