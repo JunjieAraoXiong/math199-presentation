@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="480" viewBox="0 0 940 480">
+<title>Why a perpendicular residual wins</title><desc>Move the candidate point along the horizontal axis and compare squared distances to (3, 2).</desc>
+<rect width="940" height="480" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="35.00" y="36.00" text-anchor="start" fill="#006e65" font-size="15" font-weight="700">MATH 199     /     02</text>
+<text x="905.00" y="36.00" text-anchor="end" fill="#466275" font-size="14" font-weight="700">WORKED EXAMPLE</text>
+<text x="35.00" y="78.00" text-anchor="start" fill="#142e46" font-size="31" font-weight="700">Why a perpendicular residual wins</text>
+<text x="35.00" y="111.00" text-anchor="start" fill="#466275" font-size="19" font-weight="400">Move the candidate point along the horizontal axis and compare squared distances to (3, 2).</text>
+<path d="M35.00 133.00L905.00 133.00" stroke="#ccdce2" stroke-width="1"/>
+<path d="M58.00 352.00L420.00 352.00" stroke="#466275" stroke-width="2"/>
+<path d="M58.00 352.00L58.00 166.00" stroke="#466275" stroke-width="2"/>
+<text x="58.00" y="377.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">0</text>
+<text x="121.00" y="377.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">1</text>
+<text x="184.00" y="377.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">2</text>
+<text x="247.00" y="377.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">3</text>
+<text x="310.00" y="377.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">4</text>
+<text x="373.00" y="377.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">5</text>
+<path d="M121.00 352.00L247.00 206.00" stroke="#b7451e" stroke-width="1.7" stroke-dasharray="5 4"/>
+<circle cx="121.00" cy="352.00" r="5" fill="#b7451e" stroke="#b7451e" stroke-width="2.3"/>
+<path d="M184.00 352.00L247.00 206.00" stroke="#b7451e" stroke-width="1.7" stroke-dasharray="5 4"/>
+<circle cx="184.00" cy="352.00" r="5" fill="#b7451e" stroke="#b7451e" stroke-width="2.3"/>
+<path d="M247.00 352.00L247.00 206.00" stroke="#006e65" stroke-width="3"/>
+<circle cx="247.00" cy="352.00" r="5" fill="#006e65" stroke="#006e65" stroke-width="2.3"/>
+<circle cx="247.00" cy="206.00" r="5" fill="#142e46" stroke="#142e46" stroke-width="2.3"/>
+<text x="247.00" y="186.00" text-anchor="middle" fill="#142e46" font-size="18" font-weight="700">(3, 2)</text>
+<polyline points="247.00,339.00 260.00,339.00 260.00,352.00" fill="none" stroke="#006e65" stroke-width="1.7"/>
+<text x="263.00" y="276.00" text-anchor="start" fill="#006e65" font-size="16" font-weight="600">error length 2</text>
+<path d="M455.00 167.00L455.00 388.00" stroke="#ccdce2" stroke-width="1"/>
+<path d="M528.00 327.00L888.00 327.00" stroke="#ccdce2" stroke-width="1"/>
+<text x="514.00" y="332.00" text-anchor="end" fill="#466275" font-size="15" font-weight="400">4</text>
+<path d="M528.00 267.00L888.00 267.00" stroke="#ccdce2" stroke-width="1"/>
+<text x="514.00" y="272.00" text-anchor="end" fill="#466275" font-size="15" font-weight="400">8</text>
+<path d="M528.00 207.00L888.00 207.00" stroke="#ccdce2" stroke-width="1"/>
+<text x="514.00" y="212.00" text-anchor="end" fill="#466275" font-size="15" font-weight="400">12</text>
+<polyline points="535.00,192.00 538.40,196.46 541.80,200.85 545.20,205.16 548.60,209.40 552.00,213.56 555.40,217.65 558.80,221.66 562.20,225.60 565.60,229.46 569.00,233.25 572.40,236.96 575.80,240.60 579.20,244.16 582.60,247.65 586.00,251.06 589.40,254.40 592.80,257.66 596.20,260.85 599.60,263.96 603.00,267.00 606.40,269.96 609.80,272.85 613.20,275.66 616.60,278.40 620.00,281.06 623.40,283.65 626.80,286.16 630.20,288.60 633.60,290.96 637.00,293.25 640.40,295.46 643.80,297.60 647.20,299.66 650.60,301.65 654.00,303.56 657.40,305.40 660.80,307.16 664.20,308.85 667.60,310.46 671.00,312.00 674.40,313.46 677.80,314.85 681.20,316.16 684.60,317.40 688.00,318.56 691.40,319.65 694.80,320.66 698.20,321.60 701.60,322.46 705.00,323.25 708.40,323.96 711.80,324.60 715.20,325.16 718.60,325.65 722.00,326.06 725.40,326.40 728.80,326.66 732.20,326.85 735.60,326.96 739.00,327.00 742.40,326.96 745.80,326.85 749.20,326.66 752.60,326.40 756.00,326.06 759.40,325.65 762.80,325.16 766.20,324.60 769.60,323.96 773.00,323.25 776.40,322.46 779.80,321.60 783.20,320.66 786.60,319.65 790.00,318.56 793.40,317.40 796.80,316.16 800.20,314.85 803.60,313.46 807.00,312.00 810.40,310.46 813.80,308.85 817.20,307.16 820.60,305.40 824.00,303.56 827.40,301.65 830.80,299.66 834.20,297.60 837.60,295.46 841.00,293.25 844.40,290.96 847.80,288.60 851.20,286.16 854.60,283.65 858.00,281.06 861.40,278.40 864.80,275.66 868.20,272.85 871.60,269.96 875.00,267.00" fill="none" stroke="#006e65" stroke-width="3.5"/>
+<text x="535.00" y="387.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">0</text>
+<text x="603.00" y="387.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">1</text>
+<text x="671.00" y="387.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">2</text>
+<text x="739.00" y="387.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">3</text>
+<text x="807.00" y="387.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">4</text>
+<text x="875.00" y="387.00" text-anchor="middle" fill="#466275" font-size="15" font-weight="400">5</text>
+<circle cx="603.00" cy="267.00" r="5" fill="#b7451e" stroke="#b7451e" stroke-width="2.3"/>
+<circle cx="671.00" cy="312.00" r="5" fill="#b7451e" stroke="#b7451e" stroke-width="2.3"/>
+<circle cx="739.00" cy="327.00" r="5" fill="#006e65" stroke="#006e65" stroke-width="2.3"/>
+<text x="730.00" y="174.00" text-anchor="middle" fill="#142e46" font-size="18" font-weight="700">Squared error = (t − 3)² + 4</text>
+<text x="739.00" y="354.00" text-anchor="middle" fill="#006e65" font-size="16" font-weight="600">minimum</text>
+<text x="236.00" y="407.00" text-anchor="middle" fill="#466275" font-size="17" font-weight="400">Candidate (t, 0)</text>
+<text x="707.00" y="412.00" text-anchor="middle" fill="#466275" font-size="17" font-weight="400">Horizontal coordinate t</text>
+<rect x="0.00" y="429.00" width="940.00" height="51.00" fill="#eff6f5"/>
+<text x="35.00" y="461.00" text-anchor="start" fill="#142e46" font-size="17" font-weight="600">Only t = 3 makes the horizontal error vanish. The vertical contribution is always 2² = 4.</text>
+</g></svg>

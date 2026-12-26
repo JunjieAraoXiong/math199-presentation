@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="480" viewBox="0 0 940 480">
+<title>A fair forecast can change after every toss</title><desc>Predict the number of heads in two independent fair tosses. Each node shows the current mean.</desc>
+<rect width="940" height="480" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="35.00" y="36.00" text-anchor="start" fill="#006e65" font-size="15" font-weight="700">MATH 199     /     05</text>
+<text x="905.00" y="36.00" text-anchor="end" fill="#466275" font-size="14" font-weight="700">WORKED EXAMPLE</text>
+<text x="35.00" y="78.00" text-anchor="start" fill="#142e46" font-size="31" font-weight="700">A fair forecast can change after every toss</text>
+<text x="35.00" y="111.00" text-anchor="start" fill="#466275" font-size="19" font-weight="400">Predict the number of heads in two independent fair tosses. Each node shows the current mean.</text>
+<path d="M35.00 133.00L905.00 133.00" stroke="#ccdce2" stroke-width="1"/>
+<text x="122.00" y="166.00" text-anchor="middle" fill="#466275" font-size="16" font-weight="700">Before play</text>
+<text x="452.00" y="166.00" text-anchor="middle" fill="#466275" font-size="16" font-weight="700">First toss</text>
+<text x="800.00" y="166.00" text-anchor="middle" fill="#466275" font-size="16" font-weight="700">Both tosses</text>
+<path d="M122.00 295.00L452.00 235.00" stroke="#466275" stroke-width="2"/>
+<text x="285.00" y="247.00" text-anchor="middle" fill="#466275" font-size="17" font-weight="700">H</text>
+<path d="M452.00 235.00L800.00 205.00" stroke="#466275" stroke-width="2"/>
+<circle cx="800.00" cy="205.00" r="21" fill="#d8efea" stroke="#006e65" stroke-width="2.3"/>
+<text x="800.00" y="211.00" text-anchor="middle" fill="#006e65" font-size="18" font-weight="700">2</text>
+<text x="854.00" y="211.00" text-anchor="middle" fill="#466275" font-size="17" font-weight="400">HH</text>
+<path d="M452.00 235.00L800.00 265.00" stroke="#466275" stroke-width="2"/>
+<circle cx="800.00" cy="265.00" r="21" fill="#d8efea" stroke="#006e65" stroke-width="2.3"/>
+<text x="800.00" y="271.00" text-anchor="middle" fill="#006e65" font-size="18" font-weight="700">1</text>
+<text x="854.00" y="271.00" text-anchor="middle" fill="#466275" font-size="17" font-weight="400">HT</text>
+<circle cx="452.00" cy="235.00" r="28" fill="#d8efea" stroke="#006e65" stroke-width="2.3"/>
+<text x="452.00" y="241.00" text-anchor="middle" fill="#006e65" font-size="18" font-weight="700">1.5</text>
+<path d="M122.00 295.00L452.00 355.00" stroke="#466275" stroke-width="2"/>
+<text x="285.00" y="353.00" text-anchor="middle" fill="#466275" font-size="17" font-weight="700">T</text>
+<path d="M452.00 355.00L800.00 325.00" stroke="#466275" stroke-width="2"/>
+<circle cx="800.00" cy="325.00" r="21" fill="#d8efea" stroke="#006e65" stroke-width="2.3"/>
+<text x="800.00" y="331.00" text-anchor="middle" fill="#006e65" font-size="18" font-weight="700">1</text>
+<text x="854.00" y="331.00" text-anchor="middle" fill="#466275" font-size="17" font-weight="400">TH</text>
+<path d="M452.00 355.00L800.00 385.00" stroke="#466275" stroke-width="2"/>
+<circle cx="800.00" cy="385.00" r="21" fill="#d8efea" stroke="#006e65" stroke-width="2.3"/>
+<text x="800.00" y="391.00" text-anchor="middle" fill="#006e65" font-size="18" font-weight="700">0</text>
+<text x="854.00" y="391.00" text-anchor="middle" fill="#466275" font-size="17" font-weight="400">TT</text>
+<circle cx="452.00" cy="355.00" r="28" fill="#d8efea" stroke="#006e65" stroke-width="2.3"/>
+<text x="452.00" y="361.00" text-anchor="middle" fill="#006e65" font-size="18" font-weight="700">0.5</text>
+<circle cx="122.00" cy="295.00" r="28" fill="#142e46" stroke="#142e46" stroke-width="2.3"/>
+<text x="122.00" y="302.00" text-anchor="middle" fill="white" font-size="20" font-weight="700">1</text>
+<rect x="0.00" y="429.00" width="940.00" height="51.00" fill="#eff6f5"/>
+<text x="35.00" y="461.00" text-anchor="start" fill="#142e46" font-size="17" font-weight="600">Each parent is the mean of its two children. With unequal chances, use a weighted mean.</text>
+</g></svg>
