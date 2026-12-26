@@ -1,0 +1,50 @@
+\input{style.tex}
+\begin{document}
+\startplate{1}{09A}{EXIT PROBABILITIES}{A fair step puts each value halfway between its neighbors}
+\splitline
+\foreach \i/\q in {0/0,1/{1/5},2/{2/5},3/{3/5},4/{4/5},5/1}{
+\pgfmathsetmacro{\x}{1.24+1.71*\i}
+\pgfmathsetmacro{\y}{2.15+.555*\i}
+\draw[wire,dashed] (\x,1.49)--(\x,\y);
+\node[txt] at (\x,1.05) {$\i$};
+\node[txt,quiet] at (\x,\y+.43) {$\q$};}
+\draw[good,curve] (1.24,2.15)--(9.79,4.925);
+\foreach \i in {0,...,5}{\spot{1.24+1.71*\i}{2.15+.555*\i}{good}}
+\spot{4.66}{3.26}{bad}
+\draw[bad,thick,->] (4.53,1.35)..controls (4.1,1.92) and (3.46,1.92)..(3.08,1.35);
+\draw[bad,thick,->] (4.79,1.35)..controls (5.22,1.92) and (5.86,1.92)..(6.24,1.35);
+\node[mini,bad] at (4.66,.51) {START};
+\node[mini,quiet,anchor=west] at (.85,5.14) {CHANCE OF HITTING 5 FIRST};
+\tagtext{5.04}{BOUNDARY VALUES}
+\formula{4.34}{$h_0=0,\quad h_5=1$}
+\bodytext{3.5}{Equal steps in position give equal changes in probability.}
+\tagtext{2.52}{START AT TWO}
+\formula{1.63}{$h_2=\tfrac12(\tfrac15+\tfrac35)=\tfrac25$}
+\bodytext{.76}{Average the next two values.}
+\finishplate
+\startplate{0}{09B}{EXPECTED DURATION}{The first step adds one to the average time left}
+\splitline
+\foreach \i/\q in {0/0,1/4,2/6,3/6,4/4,5/0}{
+\pgfmathsetmacro{\x}{1.24+1.71*\i}
+\pgfmathsetmacro{\y}{1.25+.595*\q}
+\draw[wire] (\x,1.25)--(\x,\y);
+\node[txt,quiet] at (\x,.81) {$\i$};
+\node[txt] at (\x,\y+.41) {$\q$};}
+\draw[wire] (1.24,1.25)--(9.79,1.25);
+\draw[good,curve] (1.24,1.25)--(2.95,3.63)--(4.66,4.82)--(6.37,4.82)--(8.08,3.63)--(9.79,1.25);
+\draw[quiet,dashed,thick] (2.95,3.63)--(6.37,4.82);
+\draw[bad,thick] (4.66,4.225)--(4.66,4.82);
+\ring{4.66}{4.225}{bad}
+\foreach \i/\q in {0/0,1/4,2/6,3/6,4/4,5/0}{\spot{1.24+1.71*\i}{1.25+.595*\q}{good}}
+\spot{4.66}{4.82}{bad}
+\draw[bad,->] (5.48,3.25)--(4.82,4.08);
+\node[txt,bad,anchor=west] at (5.11,2.96) {Neighbor mean $5$};
+\node[mini,quiet] at (5.51,.37) {STARTING POSITION};
+\tagtext{5.04}{BOUNDARY VALUES}
+\formula{4.34}{$m_0=m_5=0$}
+\bodytext{3.55}{At either endpoint the walk has already stopped.}
+\tagtext{2.52}{START AT TWO}
+\formula{1.65}{$m_2=\textcolor{ember}{1}+\tfrac{4+6}2=6$}
+\bodytext{.76}{Count the move, then the wait.}
+\finishplate
+\end{document}

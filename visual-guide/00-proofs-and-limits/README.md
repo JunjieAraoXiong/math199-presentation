@@ -6,7 +6,7 @@
 
 *What you need* — Basic algebra, inequalities and fractions.
 
-![Alternating terms enter the strict interval from minus 0.2 to plus 0.2 permanently at n equals 6.](epsilon.svg)
+![For the alternating sequence, the fifth term touches the excluded boundary and the entire tail from index six stays inside the band.](cutoff.svg)
 
 ### Read the quantifiers in order
 
@@ -16,17 +16,9 @@
 
 ### What counts as an endpoint?
 
-![A contains minus one but excludes two. B excludes zero but contains three. Their intersection excludes both endpoints.](intervals.svg)
+![Membership of zero in A and B is tracked vertically through the intersection and union.](membership.svg)
 
 An open circle means equality fails the test. Here $A=[-1,2)$ and $B=(0,3]$. Their intersection is $(0,2)$. The same strict comparison rules out $n=5$ at tolerance $0.2$.
-
-### One sequence, two pictures
-
-![Lebl's drawing of ten sequence values on a graph and on a single number line.](lebl-sequence.svg)
-
-[Jiří Lebl, *Basic Analysis I*, Figure 2.1](https://www.jirka.org/ra/html/sec_seqsandlims.html#figsequenceconvergence) · © Jiří Lebl · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · original SVG.
-
-The upper graph retains the order of the terms. The lower line shows distances from the limit. To prove convergence, use both ideas together.
 
 ### Connect the sequence to calculus
 
@@ -47,4 +39,4 @@ The strict test gives $N=9$ because the eighth term is exactly $1/8$ away. The n
 - [Lebl · Basic Analysis I, §2.1, PDF p. 52](https://www.jirka.org/ra/realanal.pdf#page=52) · Compare the order of the quantifiers with the shaded band.
 - [Strang · Calculus, §4.1, PDF p. 217](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf#page=217) · Move from one rate of change to the chain rule.
 
-[Figure credits](../CREDITS.md) · [All topics](../README.md) · [Next](../01-measure-and-integration/README.md)
+[Figure source](../source/00.tex) · [Figure credits](../CREDITS.md) · [All topics](../README.md) · [Next](../01-measure-and-integration/README.md)

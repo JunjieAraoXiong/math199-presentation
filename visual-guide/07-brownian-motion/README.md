@@ -6,7 +6,7 @@
 
 *What you need* — Independent sums from 04 and convergence from 00.
 
-![The observation at time one uses U. The observation at time four uses the same U and an independent increment V of variance three.](shared-time.svg)
+![Two bars for B at times one and four share a unit segment U. Only the second bar includes an independent segment V of length three.](overlap.svg)
 
 ### Build the covariance from disjoint time intervals
 
@@ -20,11 +20,9 @@ For jointly Gaussian observations, subtracting the best linear predictor gives a
 
 ### Decide whether the question concerns one time or the whole path
 
-![A single simulation shown on grids of two, eight and 128 intervals. Finer grids reveal additional changes between old points.](refinement.svg)
+The reflection diagram below is schematic. A coarse sampling grid can miss a crossing between observations. This is why the distribution of the endpoint alone cannot answer a question about the path maximum without another argument.
 
-A coarse sampling grid can miss a crossing between observations. This is why the distribution of the endpoint alone cannot answer a question about the path maximum without another argument.
-
-![Two paths agree until hitting level a and then reflect across that level, ending on opposite sides.](reflection.svg)
+![At the first hit of a barrier the path splits into two mirrored futures ending equally far above and below the barrier.](barrier.svg)
 
 For $a>0$, reflect the segment after the first hit of $a$. By the strong Markov property and symmetry, the paths that hit and finish below have the same probability as those finishing above. The normal endpoint has zero probability of equaling the barrier. Consequently, for $t>0$,
 
@@ -50,4 +48,4 @@ The endpoint standard deviation is $2$. The endpoint tail is $1-\Phi(1)\approx0.
 - [MIT 18.642 · Brownian motion, PDF pp. 35–39](https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/mit18_642_f24_lec14_1.pdf#page=35) · Follow the reflected path through the maximum formula.
 - [Random Services, Standard Brownian motion](https://www.randomservices.org/random/brown/Standard.html) · Review the covariance of the process and compare its paths with the three grids.
 
-[Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../06-markov-chains/README.md) · [Next](../08-jumps-and-harmonic-functions/README.md)
+[Figure source](../source/07.tex) · [Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../06-markov-chains/README.md) · [Next](../08-jumps-and-harmonic-functions/README.md)

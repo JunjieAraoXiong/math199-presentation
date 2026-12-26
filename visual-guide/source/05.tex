@@ -1,0 +1,49 @@
+\input{style.tex}
+\begin{document}
+\startplate{1}{05A}{CONDITIONAL EXPECTATION}{Read a fair forecast from right to left}
+\foreach \x/\label in {1.5/{START},5.1/{ONE TOSS},9.0/{TWO TOSSES}}{\node[mini,quiet] at (\x,5.44) {\label};}
+\foreach \y/\v/\t in {4/1.5/H,1.65/0.5/T}{
+\draw[wire,line width=1.2pt] (1.5,2.84)--(5.1,\y);
+\draw[good,thick,->] (5.1,\y)--($(5.1,\y)!.53!(1.5,2.84)$);
+\foreach \d in {-.6,.6}{
+\draw[wire,line width=1.2pt] (5.1,\y)--(9,{\y+\d});
+\draw[good,->,thick] (9,{\y+\d})--($(9,{\y+\d})!.58!(5.1,\y)$);}
+\fill[tint] (5.1,\y) circle(.44);
+\node[eq,good] at (5.1,\y) {$\v$};
+\node[txt,quiet] at (4.3,\y) {$\t$};}
+\foreach \y/\n/\lab in {4.6/2/HH,3.4/1/HT,2.25/1/TH,1.05/0/TT}{
+\fill[good] (9,\y) circle(.35);\node[txt,bg] at (9,\y) {$\n$};
+\node[txt,quiet,anchor=west] at (9.61,\y) {\lab};}
+\fill[bad] (1.5,2.84) circle(.49);
+\node[eq,bg] at (1.5,2.84) {$1$};
+\splitline
+\tagtext{5.24}{AVERAGE EACH PAIR}
+\formula{4.33}{$(2+1)/2=1.5$}
+\formula{3.61}{$(1+0)/2=0.5$}
+\tagtext{2.54}{AVERAGE ONCE MORE}
+\formula{1.72}{$(1.5+0.5)/2=1$}
+\bodytext{.86}{The initial forecast is one head in two fair tosses.}
+\finishplate
+\startplate{0}{05B}{STOPPING TIMES}{A decision must agree across indistinguishable paths}
+\node[mini,quiet,anchor=west] at (.8,5.4) {FIRST TOSS};
+\node[mini,quiet,anchor=west] at (4.1,5.4) {FULL PATH};
+\node[mini,good] at (8.83,5.4) {STOP AFTER THE FIRST HEAD};
+\node[mini,bad] at (13.91,5.4) {CHOOSE THE LARGER FORECAST};
+\foreach \y/\s in {4.26/H,2.06/T}{
+\fill[tint,rounded corners=3pt] (.8,\y-.76) rectangle (3.08,\y+.76);
+\node[eq,good] at (1.94,\y) {$\s$};
+\draw[quiet] (3.08,\y)--(3.56,\y)--(3.56,\y+.42)--(4.23,\y+.42)
+(3.56,\y)--(3.56,\y-.42)--(4.23,\y-.42);}
+\foreach \y/\p/\ok/\badchoice in {4.68/HH/1/2,3.84/HT/1/1,2.48/TH/2/2,1.64/TT/2/1}{
+\node[txt] at (4.9,\y) {\p};
+\draw[wire,dotted] (5.52,\y)--(7.68,\y);
+\node[txt,good] at (8.83,\y) {Toss \ok};
+\node[txt,bad] at (13.91,\y) {Toss \badchoice};}
+\foreach \y in {4.26,2.06}{
+\draw[good,decorate,decoration={brace,amplitude=3pt}] (9.7,\y+.68)--(9.7,\y-.68);
+\node[mini,good,anchor=west] at (10.05,\y) {same};
+\draw[bad,decorate,decoration={brace,amplitude=3pt}] (14.78,\y+.68)--(14.78,\y-.68);
+\node[mini,bad,anchor=west] at (15.13,\y) {split};}
+\node[txt,quiet,anchor=west] at (.8,.65) {After H, both HH and HT are possible. To choose different times you would need the second toss.};
+\finishplate
+\end{document}

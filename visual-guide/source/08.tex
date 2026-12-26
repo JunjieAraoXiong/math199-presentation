@@ -1,0 +1,56 @@
+\input{style.tex}
+\begin{document}
+\startplate{1}{08A}{COMPOUND JUMPS}{Three arrivals can add up to five units}
+\foreach \x/\t in {3.53/1,6.48/2.5,9.43/4}{
+\draw[wire,dashed] (\x,.98)--(\x,5.41);
+\node[txt,quiet] at (\x,.59) {$\t$};}
+\foreach \y/\n in {3.60/{N_t},1.07/{X_t}}{
+\node[eq,quiet] at (.88,\y+.54) {$\n$};\draw[wire] (1.56,\y)--(10.44,\y);}
+\draw[good,curve] (1.56,3.60)--(3.53,3.60) (3.53,4.12)--(6.48,4.12) (6.48,4.64)--(9.43,4.64) (9.43,5.16)--(10.44,5.16);
+\draw[bad,curve] (1.56,1.07)--(3.53,1.07) (3.53,1.83)--(6.48,1.83) (6.48,1.45)--(9.43,1.45) (9.43,2.97)--(10.44,2.97);
+\foreach \x/\a/\b/\c/\d/\j in {3.53/3.6/4.12/1.07/1.83/{+2},6.48/4.12/4.64/1.83/1.45/{-1},9.43/4.64/5.16/1.45/2.97/{+4}}{
+\ring{\x}{\a}{good}\spot{\x}{\b}{good}
+\ring{\x}{\c}{bad}\spot{\x}{\d}{bad}
+\node[txt,good] at (\x+.47,\b+.26) {$+1$};
+\node[txt,bad] at (\x+.47,\d+.26) {$\j$};}
+\splitline
+\tagtext{5.11}{NUMBER OF ARRIVALS}
+\formula{4.42}{$N_4=1+1+1=3$}
+\bodytext{3.68}{Each event counts once.}
+\node[mini,bad,anchor=west] at (11.44,2.66) {SUM OF MARKS};
+\formula{1.95}{$X_4=2-1+4=5$}
+\bodytext{1.04}{The second event adds one arrival and lowers the total.}
+\finishplate
+\startplate{0}{08B}{HARMONIC FUNCTIONS}{A quarter turn explains the circle average}
+\foreach \x/\label in {4.1/{x^2-y^2},12.86/{x^2+y^2}}{
+\begin{scope}[shift={(\x,3.10)}]
+\node[eq] at (0,2.28) {$\label$};
+\draw[wire] (-2,0)--(2,0) (0,-1.8)--(0,1.8);
+\draw[wire] (0,0) circle(1.15);
+\draw[wire] (0,0) circle(.65);
+\end{scope}}
+\begin{scope}[shift={(4.1,3.10)}]
+\foreach \a in {0,90,180,270}{
+\pgfmathtruncatemacro{\pos}{mod(\a,180)}
+\ifnum\pos=0\colorlet{arcink}{good}\else\colorlet{arcink}{bad}\fi
+\fill[arcink!9!paper] (0,0)--({\a-45}:1.58) arc[start angle=\a-45,delta angle=90,radius=1.58]--cycle;
+\draw[arcink,line width=3pt] ({\a-44}:1.58) arc[start angle=\a-44,delta angle=88,radius=1.58];
+\foreach \d in {-39,-33,...,39}{
+\draw[arcink,line width=1pt] ({\a+\d}:1.54)--({\a+\d}:{1.54-.81*cos(2*\d)});}}
+\foreach \a/\sign/\c in {0/+/good,90/-/bad,180/+/good,270/-/bad}{\node[eq,\c] at (\a:.50) {$\sign$};}
+\draw[quiet,->,thick] (10:1.83) arc[start angle=10,end angle=80,radius=1.83];
+\node[mini,quiet] at (1.73,1.42) {$90^\circ$};
+\end{scope}
+\begin{scope}[shift={(12.86,3.10)}]
+\fill[good!9!paper] (0,0) circle(1.58);
+\draw[good,line width=3pt] (0,0) circle(1.58);
+\foreach \a in {0,6,...,354}{\draw[good,line width=1pt] (\a:1.54)--(\a:.73);}
+\foreach \a in {0,90,180,270}{\node[eq,good] at (\a:.50) {$+$};}
+\end{scope}
+\foreach \x in {4.1,12.86}{\fill[fg] (\x,3.10) circle(.24);\node[txt,bg] at (\x,3.1) {$0$};}
+\draw[wire] (8.5,.75)--(8.5,5.35);
+\node[txt] at (4.1,.87) {Opposite signs cancel. The mean is $0$.};
+\node[txt] at (12.86,.87) {Every value is $+1$. The mean is $1$.};
+\node[mini,quiet,anchor=east] at (16.27,7.12) {SPOKE LENGTH SHOWS MAGNITUDE};
+\finishplate
+\end{document}

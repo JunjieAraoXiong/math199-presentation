@@ -6,13 +6,11 @@
 
 *What you need* — Conditional probability from 04 and projection from 02.
 
-![A two-toss forecast tree. The starting mean is one. After a head it is 1.5 and after a tail it is 0.5.](forecast.svg)
+![Starting at the four terminal head counts, average siblings to get 1.5 and 0.5, then average those numbers to get one.](forecast.svg)
 
 ### First decide what is observable
 
 Let $Y$ be the total number of heads in two independent fair tosses. Before either toss we know only that the final result lies in $\{HH,HT,TH,TT\}$. After the first toss we can distinguish two groups. After both tosses we know the result.
-
-![The original four outcomes split into two blocks, then into singletons. The corresponding information sets contain 2, 4 and 16 events.](information.svg)
 
 A partition into $k$ distinguishable blocks gives $2^k$ events by taking all unions of blocks. The increasing families of events are the filtration $\mathcal F_0\subseteq\mathcal F_1\subseteq\mathcal F_2$.
 
@@ -36,6 +34,8 @@ Stop after the first head or after toss two, whichever occurs first. The rule us
 <details>
 <summary>Find the hidden information</summary>
 
+![A valid stopping rule agrees on whether to stop after H across HH and HT. Choosing the larger forecast requires looking ahead.](information.svg)
+
 The four maxima in the order HH, HT, TH, TT are $2,1.5,1,0.5$. Their mean is $5/4$. On H you would need the second toss to decide whether to keep the first forecast. The selection rule fails the stopping-time test, so the bounded stopping theorem does not apply.
 
 </details>
@@ -47,4 +47,4 @@ The four maxima in the order HH, HT, TH, TT are $2,1.5,1,0.5$. Their mean is $5/
 - [MIT 6.436J · Martingales II, PDF pp. 3–4](https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/f8ffbc1a27d17d83aaca980fc499d477_MIT6_436JF18_lec26.pdf#page=3) · Read the stopping hypotheses before using the gambler’s ruin formulas.
 - [Random Services, Martingales](https://randomservices.org/random/martingales/index.html) · Compare the definition of a fair game with the conditional means in the table.
 
-[Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../04-probability/README.md) · [Next](../06-markov-chains/README.md)
+[Figure source](../source/05.tex) · [Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../04-probability/README.md) · [Next](../06-markov-chains/README.md)

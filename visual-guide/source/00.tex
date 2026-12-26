@@ -1,0 +1,50 @@
+\input{style.tex}
+\begin{document}
+\startplate{1}{00A}{THE QUANTIFIERS}{One cutoff has to work for the entire tail}
+\splitline
+\fill[tint] (.7,2.57) rectangle (10.32,3.37);
+\foreach \y/\v in {2.57/-\varepsilon,3.37/+\varepsilon}{
+\draw[good,densely dashed] (.7,\y)--(10.32,\y);
+\node[txt,good,anchor=east,fill=bg,inner sep=1pt] at (10.38,\y) {$\v$};}
+\draw[wire] (.7,2.97)--(10.32,2.97);
+\foreach \n in {1,...,15}{
+\pgfmathsetmacro{\xx}{.5+.61*\n}
+\pgfmathsetmacro{\yy}{2.97+2*(-1)^\n/\n}
+\ifnum\n<6\colorlet{m}{bad}\else\colorlet{m}{good}\fi
+\draw[m,line width=.6pt] (\xx,2.97)--(\xx,\yy);
+\spot{\xx}{\yy}{m}
+\ifnum\n<8\node[mini,quiet] at (\xx,.57) {\n};\fi}
+\node[txt,quiet,anchor=east] at (10.32,.57) {index $n$};
+\draw[bad,->] (3.55,1.74)--(3.55,2.42);
+\node[txt,bad] at (3.55,1.46) {Equality fails};
+\draw[good,decorate,decoration={brace,amplitude=5pt}] (4,3.72)--(10,3.72);
+\node[txt,good] at (7,4.31) {All later errors are smaller};
+\node[eq] at (7,5.16) {$a_n=(-1)^n/n$};
+\tagtext{5.06}{CHOOSE A TOLERANCE}
+\formula{4.37}{$\varepsilon=1/5$}
+\bodytext{3.51}{The fifth term lies exactly on the lower edge.}
+\tagtext{2.50}{FIND THE FIRST INDEX}
+\formula{1.77}{$n\ge6\ \Rightarrow\ |a_n|<\varepsilon$}
+\bodytext{.93}{Every point in the tail lies strictly inside the band.}
+\finishplate
+\startplate{0}{00B}{MEMBERSHIP}{Which endpoints survive?}
+\splitline
+\foreach \x/\n in {2/-1,3.9/0,5.8/1,7.7/2,9.6/3}{
+\draw[wire] (\x,.98)--(\x,5.3);
+\node[txt,quiet] at (\x,.59) {$\n$};}
+\foreach \y/\a/\b/\t/\c in {4.94/2/7.7/A/good,3.85/3.9/9.6/B/good,2.52/3.9/7.7/{A\cap B}/bad,1.39/2/9.6/{A\cup B}/bad}{
+\node[txt,anchor=east] at (1.68,\y) {$\t$};
+\draw[\c,line width=2pt] (\a,\y)--(\b,\y);}
+\foreach \x/\y in {2/4.94,9.6/3.85}{\spot{\x}{\y}{good}}
+\foreach \x/\y in {7.7/4.94,3.9/3.85}{\ring{\x}{\y}{good}}
+\foreach \x in {3.9,7.7}{\ring{\x}{2.52}{bad}}
+\foreach \x in {2,9.6}{\spot{\x}{1.39}{bad}}
+\draw[wire] (.69,3.17)--(10.15,3.17);
+\tagtext{5.09}{FOLLOW ONE POINT}
+\formula{4.39}{$0\in A,\quad 0\notin B$}
+\bodytext{3.45}{The intersection requires both tests. The union needs only one.}
+\formula{2.31}{$A\cap B=(0,2)$}
+\formula{1.55}{$A\cup B=[-1,3]$}
+\bodytext{.75}{A solid dot means inclusion.}
+\finishplate
+\end{document}

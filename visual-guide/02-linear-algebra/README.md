@@ -6,13 +6,11 @@
 
 *What you need* — Simultaneous equations and sums of squares.
 
-![Projection onto the horizontal axis and the associated squared-error parabola with its minimum at t equals 3.](minimum.svg)
+![A right triangle splits the squared distance to any candidate into a fixed perpendicular part and an extra displacement in the allowed plane.](geometry.svg)
 
 ### Minimize a distance two ways
 
 A target $x=(3,2)$ must be approximated by a point $y=(t,0)$ on the horizontal line. The error is $(3-t,2)$. Its squared length is $(3-t)^2+4$. The only free term is nonnegative and vanishes exactly at $t=3$.
-
-![Vector x splits into its horizontal projection p and a perpendicular residual x minus p.](projection.svg)
 
 For a closed subspace $M$ of a Hilbert space, let $p\in M$ and suppose $x-p$ is perpendicular to every vector in $M$. For any candidate $y\in M$, the vector $p-y$ also lies in $M$. Pythagoras gives
 
@@ -24,11 +22,9 @@ The last term measures the cost of changing the fit. This proves optimality and 
 
 ### From coordinates to a fitted line
 
-![Two copies of vector (2,1) followed by three copies of (1,2) reach (7,8).](vectors.svg)
+Every allowed prediction is a linear combination of the chosen directions. For example, $2(2,1)+3(1,2)=(7,8)$. For a line fitted at times $-1,0,1$, the directions become $u=(1,1,1)$ and $v=(-1,0,1)$.
 
-Every allowed prediction is a linear combination of the chosen directions. The picture gives $2(2,1)+3(1,2)=(7,8)$. For a line fitted at times $-1,0,1$, the directions become $u=(1,1,1)$ and $v=(-1,0,1)$.
-
-![Three measurements at times minus one, zero and one with vertical residuals to a line of slope 1.5.](least-squares.svg)
+![The three vertical residuals for a fitted line give a vector with zero dot product against both model directions.](fit.svg)
 
 The observations are $y=(2,5,5)$. Since $u\cdot v=0$, dividing $y\cdot u$ and $y\cdot v$ by the respective squared lengths gives intercept $4$ and slope $3/2$. The residual $(-1/2,1,-1/2)$ has zero dot product with both directions. The orthogonality lives in the three-dimensional space of readings.
 
@@ -48,4 +44,4 @@ The best constant is the mean $4$, with squared error $4+1+1=6$. The fitted line
 - [Axler · Measure, Integration & Real Analysis, §8B, PDF p. 239](https://measure.axler.net/MIRA.pdf#page=239) · See how orthogonality works for functions.
 - [3Blue1Brown, Dot products and duality](https://www.3blue1brown.com/lessons/dot-products/) · Pause at the projection and predict which vectors have negative dot product.
 
-[Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../01-measure-and-integration/README.md) · [Next](../03-fourier-analysis/README.md)
+[Figure source](../source/02.tex) · [Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../01-measure-and-integration/README.md) · [Next](../03-fourier-analysis/README.md)

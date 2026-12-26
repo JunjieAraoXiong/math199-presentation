@@ -1,0 +1,48 @@
+\input{style.tex}
+\begin{document}
+\startplate{1}{02A}{ORTHOGONAL PROJECTION}{Every other fit adds a second error}
+\splitline
+\fill[tint] (.8,1.07)--(8.6,1.07)--(10.42,2.86)--(2.62,2.86)--cycle;
+\draw[quiet,thin] (1.52,1.82)--(9.36,1.82);
+\fill[good,opacity=.12] (4.15,5.01)--(4.15,1.82)--(8.15,1.82)--cycle;
+\draw[good,curve] (4.15,5.01)--(4.15,1.82);
+\draw[bad,curve] (4.15,1.82)--(8.15,1.82);
+\draw[fg,densely dashed,thick] (4.15,5.01)--(8.15,1.82);
+\draw[fg] (4.15,2.1)--(4.43,2.1)--(4.43,1.82);
+\spot{4.15}{5.01}{fg}\spot{4.15}{1.82}{good}\spot{8.15}{1.82}{bad}
+\node[eq] at (4.15,5.4) {$x$};
+\node[txt,good,anchor=east] at (3.88,3.53) {Shortest error};
+\node[txt,anchor=south,rotate=-38.56] at (6.29,3.56) {Other error};
+\node[txt,bad] at (6.12,1.44) {Extra displacement};
+\node[txt,good] at (4.15,1.44) {$p$};
+\node[txt,bad] at (8.15,1.44) {$y$};
+\node[txt,quiet,anchor=west] at (.8,.62) {Allowed predictions $M$};
+\tagtext{5.14}{THE TWO LEGS}
+\formula{4.45}{$(x-p)\perp(p-y)$}
+\bodytext{3.66}{Changing the fit can only move the point within $M$.}
+\tagtext{2.62}{PYTHAGORAS}
+\formula{1.96}{$\|x-y\|^2=$}
+\formula{1.29}{$\textcolor{surf}{\|x-p\|^2}+\textcolor{apricot}{\|p-y\|^2}$}
+\bodytext{.59}{No extra cost when $y=p$.}
+\finishplate
+\startplate{0}{02B}{LEAST SQUARES}{Three vertical errors form one perpendicular vector}
+\splitline
+\foreach \y/\n in {1.3/2,2.3/3,3.3/4,4.3/5,5.3/6}{
+\draw[wire] (1.45,\y)--(9.7,\y);
+\node[txt,quiet] at (1.08,\y) {$\n$};}
+\draw[good,curve] (1.50,1.35)--(9.30,5.25);
+\foreach \x/\y/\z/\t/\v in {2.4/1.3/1.8/-1/{-1/2},5.4/4.3/3.3/0/{+1},8.4/4.3/4.8/1/{-1/2}}{
+\node[txt,quiet] at (\x,.77) {$\t$};
+\draw[bad,line width=2pt] (\x,\z)--(\x,\y);
+\ring{\x}{\z}{good}\spot{\x}{\y}{fg}
+\node[txt,bad,anchor=west] at (\x+.23,{(\y+\z)/2}) {$\v$};}
+\node[txt,good,anchor=west] at (1.6,4.87) {Fit $\ \hat y=4+\frac32 t$};
+\node[txt,quiet,anchor=east] at (9.7,.77) {time $t$};
+\tagtext{5.09}{READ THE RESIDUAL}
+\formula{4.36}{$r=(-\tfrac12,1,-\tfrac12)$}
+\bodytext{3.55}{The residual is perpendicular to both model directions.}
+\tagtext{2.50}{CHECK BOTH DOT PRODUCTS}
+\formula{1.77}{$r\cdot(1,1,1)=0$}
+\formula{1.03}{$r\cdot(-1,0,1)=0$}
+\finishplate
+\end{document}

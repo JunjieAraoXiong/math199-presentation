@@ -1,0 +1,39 @@
+\input{style.tex}
+\begin{document}
+\startplate{1}{01A}{THE ORDER OF LIMITS}{The height grows. The area stays at one.}
+\foreach \x/\n/\w in {.82/2/2.1,6.18/4/1.05,11.54/8/.525}{
+\begin{scope}[shift={(\x,1.62)}]
+\foreach \a in {1,2,3,4,5,6,7,8}{\draw[wire,thin] (0,.435*\a)--(4.2,.435*\a);}
+\fill[tint] (0,0) rectangle (\w,.435*\n);
+\draw[good,line width=1.25pt] (0,0)--(0,.435*\n)--(\w,.435*\n)--(\w,0);
+\draw[quiet] (0,0)--(4.2,0);
+\foreach \u in {0,\w}{\ring{\u}{.435*\n}{good}\spot{\u}{0}{good}}
+\node[txt,bad,anchor=west] at (\w+.21,.435*\n) {$\n$};
+\node[txt,good] at (\w,-.31) {$1/\n$};
+\node[txt,quiet] at (4.2,-.31) {$1$};
+\node[eq] at (2.1,-1) {$\n\cdot\frac1{\n}=1$};
+\end{scope}}
+\node[txt,quiet,anchor=east] at (16.23,7.12) {$f_n(x)=n\mathbf{1}_{(0,1/n)}(x)$};
+\finishplate
+\startplate{0}{01B}{UNIFORM CONVERGENCE}{A moving point keeps the error at one half}
+\splitline
+\begin{axis}[at={(1cm,1cm)},anchor=south west,width=8.95cm,height=4.2cm,scale only axis,xmin=0,xmax=1,ymin=0,ymax=1,axis lines=left,axis line style={muted},ticks=none,clip=false,samples=111,domain=0:1]
+\draw[wire,dashed] (axis cs:0,.5)--(axis cs:1,.5);
+\foreach \n/\col in {1/quiet,2/quiet,4/good,10/bad}{
+\edef\plotcmd{\noexpand\addplot[line width=1.15pt,\col] {x^(\n)};}\plotcmd}
+\pgfplotsinvokeforeach{.5,.70710678,.84089642,.93303299}{
+\fill[fg] (axis cs:#1,.5) circle(2.1pt);}
+\draw[bad,->,thick] (axis cs:.5,.60)--(axis cs:.7,.60);
+\node[anchor=east,txt] at (axis cs:-.02,.5) {$\frac12$};
+\node[anchor=north,txt] at (axis cs:1,-.04) {$1$};
+\node[anchor=north,txt] at (axis cs:0,-.04) {$0$};
+\node[anchor=west,txt] at (axis cs:.025,.91) {$x,\ x^2,\ \textcolor{sea}{x^4},\ \textcolor{ember}{x^{10}}$};
+\end{axis}
+\tagtext{5.14}{FIX THE INPUT}
+\formula{4.47}{$x<1\ \Rightarrow\ x^n\to0$}
+\bodytext{3.69}{On $[0,1)$, each fixed point eventually falls below $1/2$.}
+\tagtext{2.68}{MOVE THE INPUT}
+\formula{1.94}{$x_n=2^{-1/n}$}
+\bodytext{1.03}{Every marked point has height $1/2$. No single cutoff works everywhere.}
+\finishplate
+\end{document}

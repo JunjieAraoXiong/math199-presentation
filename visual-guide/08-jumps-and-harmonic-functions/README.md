@@ -6,13 +6,13 @@
 
 *What you need* — Poisson counts from 06 and two-variable derivatives.
 
-![The count rises by one at times one, two and a half, and four. Each filled dot is the value immediately after the jump.](jump-path.svg)
+![The same three events are shown by count and by cumulative marks. The count increases every time but the signed total falls at the second jump.](arrivals.svg)
 
 ### Separate when from how much
 
-For the path shown, $N_1=1$ and $N_4=3$. The difference $N_4-N_1=2$ counts the arrivals in $(1,4]$. The open left end prevents double counting across adjacent time intervals.
+Read the upper trace first. The three events occur at times $1$, $2.5$ and $4$. For the path shown, $N_1=1$ and $N_4=3$. The difference $N_4-N_1=2$ counts the arrivals in $(1,4]$. The open left end prevents double counting across adjacent time intervals.
 
-Now attach marks $+2,-1,+4$ to these same arrivals. The running total visits $2,1,5$. During $(1,4]$ the number of arrivals is two and the change in the running total is $-1+4=3$.
+In the lower trace, attach marks $+2,-1,+4$ to these same arrivals. The running total visits $2,1,5$. During $(1,4]$ the number of arrivals is two and the change in the running total is $-1+4=3$.
 
 For a rate-$\lambda$ Poisson clock with independent, identically distributed marks $J_i$ independent of the clock, set $X_t=\sum_{i=1}^{N_t}J_i$. Suppose $E[J_i]=m$ and $\operatorname{Var}(J_i)=v<\infty$. Given $N_t=n$, the sum has mean $nm$ and variance $nv$. Averaging the variance and adding the variance of the conditional mean yields
 
@@ -26,9 +26,9 @@ The second term measures uncertainty in how many jumps occur.
 
 Imagine a symmetric walk from an interior point. If $h$ is a probability of success at exit, conditioning on the next step gives $h$ as the average of its neighbors. In the plane, Brownian motion starting at the center of a disk exits uniformly around the circle by rotational symmetry. For continuous boundary payoffs, harmonic extension uses the corresponding circle average at the center.
 
-![On the left, opposite signs cancel after a quarter-turn. On the right the function equals one around the entire unit circle.](circle-average.svg)
+![On the unit circle the signs of x squared minus y squared swap every quarter turn. The positive values of x squared plus y squared stay fixed.](circle.svg)
 
-On the unit circle, write $x=\cos\theta$ and $y=\sin\theta$. Then $x^2-y^2=\cos(2\theta)$ has average zero, matching the value at the origin. Its Laplacian is $2-2=0$ everywhere. By contrast, $x^2+y^2=1$ around the circle and equals zero at its center. Its Laplacian is $4$.
+The length of a radial stroke encodes the absolute value. Each sector is labeled with the sign. On the unit circle, write $x=\cos\theta$ and $y=\sin\theta$. Then $x^2-y^2=\cos(2\theta)$ has average zero, matching the value at the origin. Its Laplacian is $2-2=0$ everywhere. By contrast, $x^2+y^2=1$ around the circle and equals zero at its center. Its Laplacian is $4$.
 
 **One circle is only a test.** A mismatch rules out harmonicity in the disk. One match alone cannot establish it. For twice continuously differentiable functions, check the Laplacian throughout the domain.
 
@@ -47,4 +47,4 @@ The fair signs give $v=1$ and $m=0$. The deterministic jumps give $v=0$ and $m=1
 - [MIT 18.152 · Harmonic functions, PDF pp. 3–4](https://ocw.mit.edu/courses/18-152-introduction-to-partial-differential-equations-fall-2005/lecture1.pdf#page=3) · Follow the derivation of the mean value property.
 - [Random Services, Compound Poisson processes](https://www.randomservices.org/random/poisson/Compound.html) · Compare the roles of the counting process and the jump sizes.
 
-[Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../07-brownian-motion/README.md) · [Next](../09-mixed-review/README.md)
+[Figure source](../source/08.tex) · [Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../07-brownian-motion/README.md) · [Next](../09-mixed-review/README.md)

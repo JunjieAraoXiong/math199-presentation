@@ -1,0 +1,44 @@
+\input{style.tex}
+\begin{document}
+\startplate{1}{06A}{MARKOV CHAINS}{The gap shrinks by a factor of four at every step}
+\splitline
+\fill[tint] (1.1,5.1)--(3.78,4.12)--(6.46,3.875)--(9.14,3.81375)--(9.14,3.7525)--(6.46,3.63)--(3.78,3.14)--(1.1,1.18)--cycle;
+\draw[quiet,dashed] (.75,3.7933)--(10.26,3.7933);
+\draw[good,curve] (1.1,5.1)--(3.78,4.12)--(6.46,3.875)--(9.14,3.81375);
+\draw[bad,curve] (1.1,1.18)--(3.78,3.14)--(6.46,3.63)--(9.14,3.7525);
+\foreach \n/\x/\t/\b in {0/1.1/5.1/1.18,1/3.78/4.12/3.14,2/6.46/3.875/3.63,3/9.14/3.81375/3.7525}{
+\draw[wire,densely dotted] (\x,.94)--(\x,\b);
+\spot{\x}{\t}{good}
+\fill[bad] (\x-.04,\b-.04) rectangle (\x+.04,\b+.04);
+\node[mini,quiet] at (\x,.62) {Day \n};}
+\node[txt,good,anchor=west] at (1.4,5.22) {Working at the start};
+\node[txt,bad,anchor=west] at (1.63,1.43) {Down at the start};
+\node[txt,quiet] at (9.42,4.3) {$2/3$};
+\draw[<->,fg] (3.78,3.26)--(3.78,4.0);
+\node[eq,fill=tint,inner sep=1pt] at (3.18,3.63) {$\frac14$};
+\draw[quiet,->] (6.46,2.34)--(6.46,3.47);
+\node[txt,fill=bg,inner sep=1pt] at (6.46,2.04) {Gap $1/16$};
+\tagtext{5.14}{ONE UPDATE}
+\formula{4.44}{$u_{n+1}=\tfrac12+\tfrac14 u_n$}
+\bodytext{3.63}{The fixed point is $2/3$. Compare two starting states.}
+\tagtext{2.57}{SUBTRACT THE FIXED POINT}
+\formula{1.82}{$u_{n+1}-\tfrac23=\tfrac14(u_n-\tfrac23)$}
+\bodytext{.93}{The gap between starts also shrinks by a factor of four.}
+\finishplate
+\startplate{0}{06B}{THE INSPECTION PARADOX}{Sampling a time gives longer intervals more weight}
+\node[mini,good,anchor=west] at (.78,5.31) {PICK ONE OF FOUR INTERVALS};
+\node[mini,bad,anchor=west] at (.78,3.0) {PICK A TIME ALONG THE SAME FOUR INTERVALS};
+\foreach \a/\b/\c/\lt in {1/3.36/tint/1,3.48/5.84/clay/3,5.96/8.32/tint/1,8.44/10.8/clay/3}{
+\fill[\c] (\a,3.84) rectangle (\b,4.91);
+\node[txt] at ({(\a+\b)/2},4.375) {Length $\lt$};}
+\foreach \a/\b/\c/\lt in {1/2.225/tint/1,2.225/5.9/clay/3,5.9/7.125/tint/1,7.125/10.8/clay/3}{
+\fill[\c] (\a,1.54) rectangle (\b,2.61);
+\node[txt] at ({(\a+\b)/2},2.075) {$\lt$};}
+\foreach \n in {0,...,8}{
+\draw[quiet] ({1+1.225*\n},1.5)--++(0,-.15);
+\node[txt,quiet] at ({1+1.225*\n},1.04) {$\n$};}
+\node[eq,anchor=west] at (11.59,4.43) {$P(\text{long})=\dfrac24$};
+\node[eq,anchor=west] at (11.59,2.1) {$P(\text{long})=\dfrac68$};
+\node[txt,quiet,anchor=west] at (11.59,1.13) {Six of eight time units.};
+\finishplate
+\end{document}

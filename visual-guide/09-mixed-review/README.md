@@ -6,7 +6,7 @@
 
 *What you need* — Conditional means from 05 and transition rules from 06.
 
-![Success probabilities increase linearly from zero to one, while mean exit times are 0, 4, 6, 6, 4, 0.](exit.svg)
+![A line joins the success probabilities on a corridor of length five. Starting at two gives a probability of two fifths.](boundary.svg)
 
 ### Solve a single problem from four directions
 
@@ -17,6 +17,8 @@ A particle starts at $2$ on the integer segment from $0$ to $5$. Each step indep
 $$
 h_0=0,\quad h_5=1,\qquad m_0=m_5=0.
 $$
+
+![The plotted mean times are zero, four, six, six, four and zero. At two, the mean wait of six sits one unit above its neighbors’ average.](duration.svg)
 
 **2. Condition on the first step.** At an interior point one step of time passes even if the walk exits immediately.
 
@@ -37,15 +39,15 @@ $$
 
 | Symptom | Picture to revisit | First move |
 |---|---|---|
-| A limit test fails only at an endpoint | [Error band](../00-proofs-and-limits/epsilon.svg) | Check strict inequality. |
-| A pointwise limit loses area | [Shrinking rectangles](../01-measure-and-integration/spikes.svg) | Multiply height by width. |
-| A fit looks plausible | [Perpendicular error](../02-linear-algebra/projection.svg) | Test the residual against every allowed direction. |
-| A frequency vanishes | [Moving average](../03-fourier-analysis/filter.svg) | Count cycles inside the window. |
-| A conditional probability seems reversed | [Equally weighted squares](../04-probability/bayes-units.svg) | Restrict to the observed event. |
-| A stopping rule seems too profitable | [Information tree](../05-martingales/information.svg) | Identify the information available at the decision. |
-| A process has several possible next states | [Transition graph](../06-markov-chains/state-diagram.svg) | Condition on the first step. |
-| A barrier and an endpoint give different answers | [Reflection](../07-brownian-motion/reflection.svg) | Pair paths after the first hit. |
-| A boundary average seems wrong | [Two circles](../08-jumps-and-harmonic-functions/circle-average.svg) | Compare the center and the circle mean. |
+| A limit test fails only at an endpoint | [Error band](../00-proofs-and-limits/cutoff.svg) | Check strict inequality. |
+| A pointwise limit loses area | [Shrinking rectangles](../01-measure-and-integration/concentration.svg) | Multiply height by width. |
+| A fit looks plausible | [Perpendicular error](../02-linear-algebra/geometry.svg) | Test the residual against every allowed direction. |
+| A frequency vanishes | [Moving average](../03-fourier-analysis/cancellation.svg) | Count cycles inside the window. |
+| A conditional probability seems reversed | [Equally weighted squares](../04-probability/conditioning.svg) | Restrict to the observed event. |
+| A stopping rule seems too profitable | [Decision table](../05-martingales/information.svg) | Identify the information available at the decision. |
+| A process has several possible next states | [Two starting states](../06-markov-chains/mixing.svg) | Condition on the first step. |
+| A barrier and an endpoint give different answers | [Reflection](../07-brownian-motion/barrier.svg) | Pair paths after the first hit. |
+| A boundary average seems wrong | [Two circles](../08-jumps-and-harmonic-functions/circle.svg) | Compare the center and the circle mean. |
 
 **Try it.** Start instead at $3$. Which answer changes? Verify the time equation at $3$ directly from the plotted values.
 
@@ -61,4 +63,4 @@ The success chance increases to $3/5$. The mean time remains $6$ because reflect
 - [MIT 18.S096 · Random walk boundaries, PDF p. 3](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/f5784e4facf3de690210d17c97358eba_MIT18_S096F13_lecnote5.pdf#page=3) · Translate the starting point to zero and compare the two barriers.
 - [MIT 6.436J · Optional stopping, PDF pp. 3–4](https://ocw.mit.edu/courses/6-436j-fundamentals-of-probability-fall-2018/f8ffbc1a27d17d83aaca980fc499d477_MIT6_436JF18_lec26.pdf#page=3) · Check why a bounded stopped position helps when the time is unbounded.
 
-[Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../08-jumps-and-harmonic-functions/README.md)
+[Figure source](../source/09.tex) · [Figure credits](../CREDITS.md) · [All topics](../README.md) · [Previous](../08-jumps-and-harmonic-functions/README.md)

@@ -4,31 +4,31 @@
 
 The page references in each topic use the downloaded PDF editions. Page numbers can change when authors update their books. The topic pages also identify sections, theorem numbers or figure numbers where available.
 
-## Drawings from a reference book
+## Archived figures from a reference book
 
-The following two SVGs are unmodified copies from Jiří Lebl, *Basic Analysis I*, © 2009–2026 Jiří Lebl. They are included under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/), one of the two licenses [offered by the author](https://www.jirka.org/ra/). The license applies to these two figures. Keep this attribution and license with any copy.
+The following two archived SVGs are unmodified copies from Jiří Lebl, *Basic Analysis I*, © 2009–2026 Jiří Lebl. They are included under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/), one of the two licenses [offered by the author](https://www.jirka.org/ra/). The license applies to these two figures. Keep this attribution and license with any copy.
 
-| Local figure | Original context | Author’s vector file |
+| Archived figure | Original context | Author’s vector file |
 |---|---|---|
-| [Sequence convergence](00-proofs-and-limits/lebl-sequence.svg) | [Figure 2.1 · Sequences and limits](https://www.jirka.org/ra/html/sec_seqsandlims.html#figsequenceconvergence) | [SVG](https://www.jirka.org/ra/html/figures/sequence-convergence_full-mbxpdft.svg) |
-| [Uniform convergence](01-measure-and-integration/lebl-uniform.svg) | [Figure 6.3 · Pointwise and uniform convergence](https://www.jirka.org/ra/html/sec_puconv.html#fig_uniformconv) | [SVG](https://www.jirka.org/ra/html/figures/uniformconv-mbx.svg) |
+| [Sequence convergence](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/00-proofs-and-limits/lebl-sequence.svg) | [Figure 2.1 · Sequences and limits](https://www.jirka.org/ra/html/sec_seqsandlims.html#figsequenceconvergence) | [SVG](https://www.jirka.org/ra/html/figures/sequence-convergence_full-mbxpdft.svg) |
+| [Uniform convergence](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/01-measure-and-integration/lebl-uniform.svg) | [Figure 6.3 · Pointwise and uniform convergence](https://www.jirka.org/ra/html/sec_puconv.html#fig_uniformconv) | [SVG](https://www.jirka.org/ra/html/figures/uniformconv-mbx.svg) |
 
-## Course drawings and new examples
+## How the course illustrations changed
 
-Twenty diagrams were typeset from the Math 199 study guide’s existing TikZ drawings. The other ten were drawn for these worked examples using the formulas in the topic pages.
+The ten two-part illustrations on the topic pages were typeset specifically for this guide. The new construction files are in [source](source/README.md). The table also preserves links to the earlier Math 199 course drawings in the [first edition](https://github.com/JunjieAraoXiong/math199-presentation/tree/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/). Those files are part of the branch history. The reading pages display the new compositions.
 
-| Topic | Course drawings | New worked example |
+| Topic | Earlier course figures | Editable figure pair |
 |---|---|---|
-| [00 · Proofs, limits and calculus](00-proofs-and-limits/README.md) | [intervals](00-proofs-and-limits/intervals.svg) | [epsilon](00-proofs-and-limits/epsilon.svg) |
-| [01 · Measure and integration](01-measure-and-integration/README.md) | [overlap](01-measure-and-integration/overlap.svg), [pointwise limit](01-measure-and-integration/pointwise-limit.svg) | [spikes](01-measure-and-integration/spikes.svg) |
-| [02 · Linear algebra and Hilbert spaces](02-linear-algebra/README.md) | [vectors](02-linear-algebra/vectors.svg), [least squares](02-linear-algebra/least-squares.svg), [projection](02-linear-algebra/projection.svg) | [minimum](02-linear-algebra/minimum.svg) |
-| [03 · Fourier series and transforms](03-fourier-analysis/README.md) | [unit circle](03-fourier-analysis/unit-circle.svg), [gibbs](03-fourier-analysis/gibbs.svg), [pulse](03-fourier-analysis/pulse.svg), [windowed cosine](03-fourier-analysis/windowed-cosine.svg) | [filter](03-fourier-analysis/filter.svg) |
-| [04 · Probability and distributions](04-probability/README.md) | [bayes](04-probability/bayes.svg), [cdf](04-probability/cdf.svg), [independent sets](04-probability/independent-sets.svg) | [bayes units](04-probability/bayes-units.svg) |
-| [05 · Conditional expectation and martingales](05-martingales/README.md) | [information](05-martingales/information.svg) | [forecast](05-martingales/forecast.svg) |
-| [06 · Markov chains and renewal](06-markov-chains/README.md) | [two step tree](06-markov-chains/two-step-tree.svg), [state diagram](06-markov-chains/state-diagram.svg), [renewal](06-markov-chains/renewal.svg) | [equilibrium](06-markov-chains/equilibrium.svg) |
-| [07 · Random walks and Brownian motion](07-brownian-motion/README.md) | [refinement](07-brownian-motion/refinement.svg), [reflection](07-brownian-motion/reflection.svg) | [shared time](07-brownian-motion/shared-time.svg) |
-| [08 · Jumps and harmonic functions](08-jumps-and-harmonic-functions/README.md) | [jump path](08-jumps-and-harmonic-functions/jump-path.svg) | [circle average](08-jumps-and-harmonic-functions/circle-average.svg) |
-| [09 · Mixed review](09-mixed-review/README.md) | See the review table | [exit](09-mixed-review/exit.svg) |
+|  [00 · Proofs, limits and calculus](00-proofs-and-limits/README.md) | [intervals](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/00-proofs-and-limits/intervals.svg) | [Source 00](source/00.tex) |
+|  [01 · Measure and integration](01-measure-and-integration/README.md) | [overlap](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/01-measure-and-integration/overlap.svg), [pointwise limit](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/01-measure-and-integration/pointwise-limit.svg) | [Source 01](source/01.tex) |
+|  [02 · Linear algebra and Hilbert spaces](02-linear-algebra/README.md) | [vectors](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/02-linear-algebra/vectors.svg), [least squares](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/02-linear-algebra/least-squares.svg), [projection](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/02-linear-algebra/projection.svg) | [Source 02](source/02.tex) |
+|  [03 · Fourier series and transforms](03-fourier-analysis/README.md) | [unit circle](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/03-fourier-analysis/unit-circle.svg), [gibbs](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/03-fourier-analysis/gibbs.svg), [pulse](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/03-fourier-analysis/pulse.svg), [windowed cosine](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/03-fourier-analysis/windowed-cosine.svg) | [Source 03](source/03.tex) |
+|  [04 · Probability and distributions](04-probability/README.md) | [bayes](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/04-probability/bayes.svg), [cdf](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/04-probability/cdf.svg), [independent sets](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/04-probability/independent-sets.svg) | [Source 04](source/04.tex) |
+|  [05 · Conditional expectation and martingales](05-martingales/README.md) | [information](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/05-martingales/information.svg) | [Source 05](source/05.tex) |
+|  [06 · Markov chains and renewal](06-markov-chains/README.md) | [two step tree](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/06-markov-chains/two-step-tree.svg), [state diagram](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/06-markov-chains/state-diagram.svg), [renewal](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/06-markov-chains/renewal.svg) | [Source 06](source/06.tex) |
+|  [07 · Random walks and Brownian motion](07-brownian-motion/README.md) | [refinement](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/07-brownian-motion/refinement.svg), [reflection](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/07-brownian-motion/reflection.svg) | [Source 07](source/07.tex) |
+|  [08 · Jumps and harmonic functions](08-jumps-and-harmonic-functions/README.md) | [jump path](https://github.com/JunjieAraoXiong/math199-presentation/blob/158253bc56702d169f1d5038697cbf60cb42bb2d/visual-guide/08-jumps-and-harmonic-functions/jump-path.svg) | [Source 08](source/08.tex) |
+|  [09 · Mixed review](09-mixed-review/README.md) | See the review table | [Source 09](source/09.tex) |
 
 ## PDF readings
 
