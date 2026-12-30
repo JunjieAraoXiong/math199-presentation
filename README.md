@@ -1,3 +1,11 @@
+# These notes have moved to [Knowledge](https://junjiearaoxiong.github.io/knowledge/)
+
+[Open the current site](https://junjiearaoxiong.github.io/knowledge/) · [Browse the new repository](https://github.com/JunjieAraoXiong/knowledge)
+
+The original pages forward lesson links, reading paths and section bookmarks to Knowledge. The original PDFs remain available at their existing addresses. With scripts disabled, the previous edition is still readable below the link to the new site.
+
+---
+
 # Our scholarly quest
 
 Notes on analysis, probability, information theory and the mathematics of AI by **Junjie Xiong**.
